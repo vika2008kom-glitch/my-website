@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1f5"/><stop offset="0.55" stop-color="#ffdce8"/><stop offset="1" stop-color="#fff7f2"/></linearGradient>
+<g id="petal"><path d="M0 0 C-10 -12 -8 -30 0 -38 C8 -30 10 -12 0 0 Z"/></g>
+<g id="flower"><use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="4" fill="#c13a6b" opacity="0.6"/></g></defs>
+<rect width="1600" height="1000" fill="url(#g)"/>
+<path d="M-20 140 C250 190 420 80 700 150 S1150 90 1650 40" fill="none" stroke="#8a5a62" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+<path d="M420 100 C470 40 540 20 600 30" fill="none" stroke="#8a5a62" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+<path d="M1000 110 C1060 150 1120 190 1170 260" fill="none" stroke="#8a5a62" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+<g transform="translate(120 165) rotate(41) scale(1.1)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(300 150) rotate(19) scale(0.9)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(520 120) rotate(50) scale(1.2)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(610 32) rotate(6) scale(0.9)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(760 150) rotate(9) scale(1.0)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(930 130) rotate(68) scale(1.1)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(1100 150) rotate(12) scale(0.9)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(1180 262) rotate(46) scale(1.0)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(1350 95) rotate(7) scale(1.2)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(1500 60) rotate(64) scale(1.0)" fill="#f7a6c1" opacity="0.9"><use href="#flower"/></g>
+<g transform="translate(344 269) rotate(151) scale(0.48)" fill="#fbd0df" opacity="0.62"><use href="#petal"/></g>
+<g transform="translate(1323 299) rotate(80) scale(0.70)" fill="#f9b8cf" opacity="0.68"><use href="#petal"/></g>
+<g transform="translate(635 981) rotate(17) scale(0.82)" fill="#f7a6c1" opacity="0.62"><use href="#petal"/></g>
+<g transform="translate(865 657) rotate(202) scale(0.73)" fill="#f9b8cf" opacity="0.68"><use href="#petal"/></g>
+<g transform="translate(1022 498) rotate(197) scale(0.38)" fill="#f9b8cf" opacity="0.70"><use href="#petal"/></g>
+<g transform="translate(794 625) rotate(280) scale(0.61)" fill="#f7a6c1" opacity="0.59"><use href="#petal"/></g>
+<g transform="translate(397 344) rotate(281) scale(0.40)" fill="#f7a6c1" opacity="0.66"><use href="#petal"/></g>
+<g transform="translate(1400 784) rotate(104) scale(0.89)" fill="#f9b8cf" opacity="0.65"><use href="#petal"/></g>
+<g transform="translate(264 474) rotate(336) scale(0.58)" fill="#fbd0df" opacity="0.48"><use href="#petal"/></g>
+<g transform="translate(893 831) rotate(295) scale(0.54)" fill="#f7a6c1" opacity="0.69"><use href="#petal"/></g>
+<g transform="translate(928 565) rotate(302) scale(0.87)" fill="#f7a6c1" opacity="0.73"><use href="#petal"/></g>
+<g transform="translate(104 785) rotate(111) scale(0.67)" fill="#fbd0df" opacity="0.78"><use href="#petal"/></g>
+<g transform="translate(455 509) rotate(241) scale(0.36)" fill="#f7a6c1" opacity="0.59"><use href="#petal"/></g>
+<g transform="translate(977 595) rotate(79) scale(0.51)" fill="#fbd0df" opacity="0.55"><use href="#petal"/></g>
+<g transform="translate(626 897) rotate(29) scale(0.60)" fill="#fbd0df" opacity="0.56"><use href="#petal"/></g>
+<g transform="translate(219 544) rotate(198) scale(0.74)" fill="#f7a6c1" opacity="0.72"><use href="#petal"/></g>
+<g transform="translate(609 385) rotate(30) scale(0.43)" fill="#fbd0df" opacity="0.54"><use href="#petal"/></g>
+<g transform="translate(776 671) rotate(95) scale(0.35)" fill="#f7a6c1" opacity="0.66"><use href="#petal"/></g>
+<g transform="translate(976 455) rotate(45) scale(0.82)" fill="#fbd0df" opacity="0.71"><use href="#petal"/></g>
+<g transform="translate(1184 565) rotate(314) scale(0.87)" fill="#fbd0df" opacity="0.77"><use href="#petal"/></g>
+<g transform="translate(628 519) rotate(37) scale(0.70)" fill="#f9b8cf" opacity="0.53"><use href="#petal"/></g>
+<g transform="translate(1575 553) rotate(40) scale(0.68)" fill="#f9b8cf" opacity="0.45"><use href="#petal"/></g>
+<g transform="translate(242 281) rotate(131) scale(0.36)" fill="#f9b8cf" opacity="0.70"><use href="#petal"/></g>
+<g transform="translate(238 402) rotate(125) scale(0.55)" fill="#f9b8cf" opacity="0.50"><use href="#petal"/></g>
+<g transform="translate(781 982) rotate(173) scale(0.52)" fill="#f9b8cf" opacity="0.49"><use href="#petal"/></g>
+<g transform="translate(548 412) rotate(298) scale(0.44)" fill="#f9b8cf" opacity="0.53"><use href="#petal"/></g>
+<g transform="translate(1523 489) rotate(248) scale(0.85)" fill="#fbd0df" opacity="0.57"><use href="#petal"/></g>
+<g transform="translate(1029 273) rotate(304) scale(0.64)" fill="#f9b8cf" opacity="0.59"><use href="#petal"/></g>
+<g transform="translate(356 633) rotate(181) scale(0.70)" fill="#fbd0df" opacity="0.77"><use href="#petal"/></g>
+<g transform="translate(1576 882) rotate(290) scale(0.80)" fill="#fbd0df" opacity="0.77"><use href="#petal"/></g>
+<g transform="translate(320 594) rotate(263) scale(0.89)" fill="#f7a6c1" opacity="0.64"><use href="#petal"/></g>
+<g transform="translate(310 684) rotate(124) scale(0.79)" fill="#fbd0df" opacity="0.85"><use href="#petal"/></g>
+<g transform="translate(1528 492) rotate(79) scale(0.47)" fill="#f9b8cf" opacity="0.59"><use href="#petal"/></g>
+<g transform="translate(772 988) rotate(220) scale(0.35)" fill="#fbd0df" opacity="0.59"><use href="#petal"/></g>
+<g transform="translate(1029 868) rotate(43) scale(0.56)" fill="#fbd0df" opacity="0.75"><use href="#petal"/></g>
+<g transform="translate(765 343) rotate(284) scale(0.53)" fill="#fbd0df" opacity="0.61"><use href="#petal"/></g>
+<g transform="translate(642 957) rotate(261) scale(0.44)" fill="#f9b8cf" opacity="0.46"><use href="#petal"/></g>
+<g transform="translate(945 572) rotate(236) scale(0.69)" fill="#fbd0df" opacity="0.84"><use href="#petal"/></g>
+<g transform="translate(1052 480) rotate(198) scale(0.42)" fill="#f9b8cf" opacity="0.77"><use href="#petal"/></g>
+<g transform="translate(1162 282) rotate(270) scale(0.43)" fill="#f9b8cf" opacity="0.78"><use href="#petal"/></g>
+<g transform="translate(338 401) rotate(105) scale(0.48)" fill="#fbd0df" opacity="0.58"><use href="#petal"/></g>
+<g transform="translate(871 867) rotate(22) scale(0.76)" fill="#f7a6c1" opacity="0.71"><use href="#petal"/></g>
+<g transform="translate(1304 613) rotate(298) scale(0.83)" fill="#f9b8cf" opacity="0.66"><use href="#petal"/></g>
+<g transform="translate(838 215) rotate(158) scale(0.45)" fill="#f9b8cf" opacity="0.76"><use href="#petal"/></g>
+<g transform="translate(240 313) rotate(223) scale(0.42)" fill="#f9b8cf" opacity="0.58"><use href="#petal"/></g>
+<g transform="translate(829 644) rotate(282) scale(0.41)" fill="#fbd0df" opacity="0.47"><use href="#petal"/></g>
+<g transform="translate(306 234) rotate(35) scale(0.60)" fill="#f9b8cf" opacity="0.75"><use href="#petal"/></g>
+<g transform="translate(1460 555) rotate(221) scale(0.63)" fill="#fbd0df" opacity="0.53"><use href="#petal"/></g>
+<g transform="translate(443 607) rotate(291) scale(0.63)" fill="#f9b8cf" opacity="0.73"><use href="#petal"/></g>
+<g transform="translate(1402 954) rotate(93) scale(0.66)" fill="#f9b8cf" opacity="0.79"><use href="#petal"/></g>
+<g transform="translate(219 297) rotate(159) scale(0.39)" fill="#f9b8cf" opacity="0.62"><use href="#petal"/></g>
+<g transform="translate(340 442) rotate(44) scale(0.78)" fill="#fbd0df" opacity="0.71"><use href="#petal"/></g>
+<g transform="translate(586 402) rotate(49) scale(0.61)" fill="#fbd0df" opacity="0.83"><use href="#petal"/></g>
+<g transform="translate(637 590) rotate(356) scale(0.81)" fill="#f9b8cf" opacity="0.73"><use href="#petal"/></g>
+<g transform="translate(1591 523) rotate(152) scale(0.55)" fill="#f9b8cf" opacity="0.74"><use href="#petal"/></g>
+</svg>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Страница-визитка начинающего веб-разработчика">
+    <title>Обо мне</title>
+    <style>
+        :root {
+            --ink: #3b2330;
+            --muted: #8a6b78;
+            --accent: #c13a6b;
+            --accent-soft: #fde2ec;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Фоновое изображение */
+        body {
+            min-height: 100vh;
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--ink);
+            background-color: #ffdce8;
+            background-image: url("images/background.svg"),
+                linear-gradient(160deg, #fff1f5, #ffdce8 55%, #fff7f2);
+            background-size: cover;
+            background-position: center top;
+            background-attachment: fixed;
+        }
+
+        nav {
+            padding: 1.5rem 0 0.5rem;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 0.5rem 1.25rem;
+            color: var(--accent);
+            font-weight: bold;
+            text-decoration: none;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 20px;
+        }
+
+        nav a:hover {
+            background-color: var(--accent-soft);
+        }
+
+        nav a[aria-current="page"] {
+            color: white;
+            background-color: var(--accent);
+        }
+
+        /* Заголовок с тенью */
+        h1 {
+            margin: 1.5rem 0 1rem;
+            font-size: 2.6rem;
+            text-align: center;
+            color: var(--accent);
+            text-shadow: 3px 3px 6px rgba(193, 58, 107, 0.45);
+        }
+
+        h2 {
+            color: var(--accent);
+        }
+
+        section,
+        article {
+            margin-bottom: 1.25rem;
+            padding: 1.5rem;
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 16px;
+            box-shadow: 0 6px 18px rgba(193, 58, 107, 0.15);
+        }
+
+        /* Скруглённые углы всем картинкам */
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 14px;
+        }
+
+        /* Фото на главной: круглое */
+        section:first-of-type img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid var(--accent-soft);
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            font-family: inherit;
+            border: 1px solid #f6c9d9;
+            border-radius: 8px;
+        }
+
+        button,
+        input[type="submit"] {
+            padding: 10px 20px;
+            color: white;
+            background-color: var(--accent);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover,
+        input[type="submit"]:hover {
+            background-color: #a22d58;
+        }
+
+        footer {
+            padding: 1rem 0 2rem;
+            text-align: center;
+            color: var(--ink);
+        }
+
+        footer p::before {
+            content: "\6851  ";
+        }
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <a href="index.html" aria-current="page">Обо мне</a>
+        <a href="project.html">Мои проекты</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h1>Обо мне</h1>
+        <p>Меня зовут Виктория Комойленко, и я начинающий веб-разработчик.</p>
+        <img src="images/2my-photo.jpg" alt="Фотография: Виктория Комойленко" width="959" height="1280">
+    </section>
+
+    <section>
+        <h2>Мои интересы</h2>
+        <ul>
+            <li>Путешествия</li>
+            <li>Просмотр фильмов</li>
+            <li>Сон</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Счётчик кликов</h2>
+        <p>Нажми на кнопку: число нажатий появится на странице и в консоли.</p>
+        <button id="myBtn">Нажми меня</button>
+        <p>Нажатий: <span id="count">0</span></p>
+    </section>
+
+    <section>
+        <h2>Связаться со мной</h2>
+        <form action="/send-message.php" method="post">
+            <p>
+                <label for="name">Имя:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+            </p>
+            <input type="submit" value="Отправить">
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Виктория Комойленко, учебная работа по CSS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
